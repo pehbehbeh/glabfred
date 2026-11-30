@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/pehbehbeh/glabfred/compare/v1.3.0...v1.4.0) (2026-11-30)
+
+
+### Features
+
+* open projects and menu lists in the browser on ↩, drill in with ⇥ ([f0f496b](https://github.com/pehbehbeh/glabfred/commit/f0f496b7856a983e8cb6b11f680d36873a8b9249))
+
 ## [1.3.0](https://github.com/pehbehbeh/glabfred/compare/v1.2.0...v1.3.0) (2026-11-21)
 
 
