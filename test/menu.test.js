@@ -10,10 +10,10 @@ test("an exact shortcut comes first even when other titles contain the letter", 
   expect(menuItems(project, "team/app ", "i")[0].title).toBe("Issues");
 });
 
-test("views autocomplete into the list, pages link directly", () => {
+test("views open in the browser and autocomplete into the list, pages link directly", () => {
   const [mrs] = menuItems(project, "team/app ", "m");
   expect(mrs.autocomplete).toBe("team/app m ");
-  expect(mrs.valid).toBe(false);
+  expect(mrs.arg).toBe("https://gitlab.example.com/team/app/-/merge_requests");
   const [repository] = menuItems(project, "team/app ", "f");
   expect(repository.arg).toBe("https://gitlab.example.com/team/app/-/tree/main");
 });

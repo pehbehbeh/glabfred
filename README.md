@@ -22,8 +22,8 @@ The workflow uses every host that `glab auth status` reports as logged in. It al
 
 Search your projects via the `glab` keyword. You can change the keyword in the Workflow's Configuration.
 
-- <kbd>↩</kbd> Open the project menu.
-- <kbd>⌘</kbd><kbd>↩</kbd> Open the project in the browser.
+- <kbd>↩</kbd> Open the project in the browser.
+- <kbd>⇥</kbd> Open the project menu.
 - <kbd>⌥</kbd><kbd>↩</kbd> Copy the project path.
 
 Projects you starred in GitLab come first and have a ★, including starred projects you aren't a member of. If the same path exists on two hosts, the host goes in front (`gitlab.com/team/app`).
@@ -45,7 +45,8 @@ In a list (merge requests, issues, files, pipelines, commits, branches, tags, re
 
 On a list entry in the project menu:
 
-- <kbd>⌘</kbd><kbd>↩</kbd> Open the whole list in GitLab.
+- <kbd>↩</kbd> Open the whole list in GitLab.
+- <kbd>⇥</kbd> Open the list in Alfred.
 - <kbd>⌥</kbd><kbd>↩</kbd> On Issues or Snippets, create a new one. On Merge requests, pick the source branch first: it lists the branches, newest first, and <kbd>↩</kbd> opens a new merge request from the chosen one.
 
 ### Shortcuts
