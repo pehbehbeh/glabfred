@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.0](https://github.com/pehbehbeh/glabfred/compare/v1.4.0...v1.5.0) (2026-12-14)
+
+
+### Features
+
+* fuzzy project search ([05e6669](https://github.com/pehbehbeh/glabfred/commit/05e666971ec1109a6717516af24ad313d7c10716))
+
 ## [1.4.0](https://github.com/pehbehbeh/glabfred/compare/v1.3.0...v1.4.0) (2026-11-30)
 
 
